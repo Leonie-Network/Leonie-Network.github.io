@@ -1,9 +1,19 @@
 title: Leonie.Network
-description: Projects around self-hosted smart home and voice assistants.
+description: SD-WAN, SDN and Hannah, built and run at home.
 url: https://about.leonie.network
 lang: en
 
-markdown: kramdown
+theme: just-the-docs
+color_scheme: dark
+
+aux_links:
+  GitHub:
+    - https://github.com/Leonie-Network
+aux_links_new_tab: true
+
+search_enabled: true
+heading_anchors: true
+footer_content: "&copy; Leonie.Network"
 
 exclude:
   - Gemfile
