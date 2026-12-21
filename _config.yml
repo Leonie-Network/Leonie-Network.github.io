@@ -1,0 +1,13 @@
+title: Leonie.Network
+description: Projects around self-hosted smart home and voice assistants.
+url: https://about.leonie.network
+lang: en
+
+markdown: kramdown
+
+exclude:
+  - Gemfile
+  - Gemfile.lock
+  - renovate.json
+  - README.md
+  - vendor
